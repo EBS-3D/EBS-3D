@@ -1,0 +1,28 @@
+# Contributing
+
+Thanks for helping. This repository is **public**: anything committed here can be seen by anyone, and it stays in the history even after it is deleted. Read the privacy rules before you add anything.
+
+## Privacy rules (required)
+
+Never commit:
+
+- **Student information**: names, initials, photos, videos, voices, grades, class lists, or work that identifies a student. Student-designed models may be added only with the parent's written permission and with no name attached.
+- **Contact details** for students, parents, teachers or volunteers: emails, phone numbers, addresses.
+- **Signup data**: form exports, rosters, attendance.
+- **Money details**: donor names and amounts, bank or account information, internal budget numbers. Public budget summaries are fine once the parent teacher group approves them.
+- **Passwords, account logins or access codes**, including Tinkercad class codes.
+- **Anything the school has not approved for public posting**, such as building layouts, schedules that reveal when children are where, or staff information.
+
+If something private is committed by mistake, tell the program chair right away. Deleting the file is not enough, because it stays in the history.
+
+## How to suggest a change
+
+1. **Small fix** (typo, broken link): edit the file on GitHub and open a pull request.
+2. **New lesson or bigger change**: open an issue first describing what you'd like to add, so we can agree on where it fits.
+3. **New model file**: add it under `models/` and list it in `models/README.md` with its source, designer and license.
+
+## Writing style
+
+- Write for a busy parent volunteer or classroom teacher with no 3D printing background.
+- Keep each lesson to one page where possible: goal, time, materials, steps, what students take home.
+- Use plain Markdown so the files read well on GitHub and on the website.

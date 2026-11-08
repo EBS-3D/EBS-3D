@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="EBS 3D Printing logo">
+<rect width="512" height="512" fill="#1c1c1e"/>
+<rect x="226" y="62" width="60" height="44" rx="6" fill="#e0232e"/>
+<rect x="216" y="56" width="80" height="12" rx="4" fill="#e0232e"/>
+<path d="M238 106 L274 106 L262 132 L250 132 Z" fill="#e0232e"/>
+<rect x="253" y="132" width="6" height="10" fill="#e0232e"/>
+<rect x="196" y="148" width="64" height="16" rx="8" fill="#e0232e"/>
+<rect x="260" y="148" width="56" height="16" rx="8" fill="#ffffff" fill-opacity="0.18"/>
+<rect x="180" y="170" width="152" height="16" rx="8" fill="#ffffff"/>
+<rect x="164" y="192" width="184" height="16" rx="8" fill="#ffffff"/>
+<rect x="148" y="214" width="216" height="16" rx="8" fill="#ffffff"/>
+<rect x="132" y="236" width="248" height="16" rx="8" fill="#ffffff"/>
+<rect x="132" y="262" width="248" height="4" rx="2" fill="#5a5a5e"/>
+<text x="256" y="356" text-anchor="middle" font-family="'Space Grotesk', Arial, Helvetica, sans-serif" font-size="96" font-weight="700" fill="#ffffff" letter-spacing="6">EBS</text>
+<text x="256" y="400" text-anchor="middle" font-family="'Space Grotesk', Arial, Helvetica, sans-serif" font-size="22" font-weight="500" fill="#e0232e" letter-spacing="7">3D PRINTING</text>
+</svg>

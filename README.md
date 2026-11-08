@@ -1,0 +1,42 @@
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="EBS 3D Printing" width="592">
+</p>
+
+# EBS 3D Printing Program
+
+A parent-run STEM program that brings 3D design and printing to every student at EBS, an elementary school. The school's parent teacher fundraising group runs the program, and it launches in January 2027.
+
+This repository is the program's public playbook: the curriculum, safety rules, tool setup guides and planning templates. Other schools and parent groups are welcome to reuse it (see [License](#license)).
+
+## Two tracks
+
+| Track | Who | What |
+| --- | --- | --- |
+| **Before-school club** | Students who sign up | A multi-week club where students design, print and take home their own projects |
+| **Full-school classroom units** | Every grade | One short unit per grade, delivered by classroom teachers with a shared printing kit |
+
+## What's here
+
+| Folder | Contents |
+| --- | --- |
+| [`docs/program/`](docs/program/) | Program overview, launch plan and timeline |
+| [`docs/curriculum/`](docs/curriculum/) | Before-school session plan and one unit per grade |
+| [`docs/safety.md`](docs/safety.md) | Printer safety rules for students, teachers and volunteers |
+| [`docs/tools/`](docs/tools/) | The design tools and model libraries we use, and how to set them up for a class |
+| [`docs/meetings/`](docs/meetings/) | Weekly status meeting format and notes template |
+| [`models/`](models/) | Print files and design templates used in lessons |
+| [`docs/assets/`](docs/assets/) | Logo and banner |
+
+## Browse it as a website
+
+The `docs/` folder is published with GitHub Pages. Once Pages is turned on, the site appears at `https://<account>.github.io/<repo>/`.
+
+## Get involved
+
+Parents, teachers and community volunteers can help with lessons, printer care and fundraising. Contact the program chair through the school's parent teacher group.
+
+To suggest a change to these docs, see [CONTRIBUTING.md](CONTRIBUTING.md). **Read the privacy rules there before adding anything.**
+
+## License
+
+Written content and lesson materials are licensed under [CC BY 4.0](LICENSE.md): reuse and adapt them freely with credit to the EBS 3D Printing Program. Third-party models in `models/` keep their original licenses, listed beside each file.

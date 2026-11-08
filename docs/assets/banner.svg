@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="592" height="292" viewBox="0 0 592 292" role="img" aria-label="EBS 3D Printing banner with a penguin and a 3D printer nozzle">
+<rect width="592" height="292" fill="#1c1c1e"/>
+<circle cx="124" cy="150" r="112" fill="#38383d"/>
+<ellipse cx="62" cy="186" rx="14" ry="44" fill="#0b0b0c" transform="rotate(18 62 186)"/>
+<ellipse cx="186" cy="178" rx="14" ry="44" fill="#0b0b0c" transform="rotate(-40 186 178)"/>
+<ellipse cx="124" cy="170" rx="62" ry="88" fill="#0b0b0c"/>
+<ellipse cx="124" cy="188" rx="42" ry="66" fill="#ffffff"/>
+<ellipse cx="124" cy="118" rx="40" ry="30" fill="#0b0b0c"/>
+<circle cx="107" cy="116" r="11" fill="#ffffff"/>
+<circle cx="141" cy="116" r="11" fill="#ffffff"/>
+<circle cx="110" cy="118" r="5" fill="#0b0b0c"/>
+<circle cx="144" cy="118" r="5" fill="#0b0b0c"/>
+<path d="M113 130 L135 130 L124 145 Z" fill="#f5a623"/>
+<rect x="76" y="150" width="96" height="15" rx="7" fill="#e0232e"/>
+<rect x="142" y="156" width="15" height="42" rx="5" fill="#e0232e"/>
+<ellipse cx="102" cy="258" rx="19" ry="8" fill="#f5a623"/>
+<ellipse cx="146" cy="258" rx="19" ry="8" fill="#f5a623"/>
+<rect x="222" y="154" width="36" height="24" rx="4" fill="#e0232e"/>
+<rect x="216" y="150" width="48" height="8" rx="3" fill="#e0232e"/>
+<path d="M230 178 L250 178 L243 192 L237 192 Z" fill="#e0232e"/>
+<rect x="216" y="200" width="30" height="12" rx="6" fill="#e0232e"/>
+<rect x="210" y="216" width="60" height="12" rx="6" fill="#ffffff"/>
+<rect x="204" y="232" width="72" height="12" rx="6" fill="#ffffff"/>
+<rect x="198" y="248" width="84" height="12" rx="6" fill="#ffffff"/>
+<g font-family="'Space Grotesk', Arial, Helvetica, sans-serif">
+<text x="306" y="136" font-size="72" font-weight="700" fill="#ffffff" letter-spacing="4">EBS</text>
+<text x="306" y="174" font-size="24" font-weight="500" fill="#e0232e" letter-spacing="6">3D PRINTING</text>
+<rect x="306" y="188" width="56" height="4" rx="2" fill="#e0232e"/>
+<text x="306" y="220" font-size="16" fill="#c4c4c8">Design it. Print it. Learn it.</text>
+</g>
+</svg>

@@ -1,0 +1,20 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Never commit private program data
+private/
+*.csv
+*.xlsx
+roster*
+signup*
+
+# Slicer and printer output (regenerate from the model file)
+*.gcode
+*.bgcode
+*.3mf.bak
+
+# Jekyll build output
+docs/_site/
+docs/.jekyll-cache/
