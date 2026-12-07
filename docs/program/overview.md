@@ -20,7 +20,7 @@ The school's parent teacher fundraising group runs the program in partnership wi
 
 **Before-school club.** A signup-based club that meets before school. Students learn a design tool, print their own projects and finish with a showcase piece.
 
-**Full-school classroom units.** Every grade gets one short unit tied to what it is already learning. Classroom teachers deliver it with a shared kit, and prints are run by the equipment team.
+**Full-school classroom units (coming soon).** Every grade will get one short unit tied to what it is already learning. Classroom teachers will deliver it with a shared kit, and the equipment team will run the prints. The units are being written with teachers now and roll out one grade at a time starting in early February 2027, after the before-school club launches.
 
 ## Funding
 

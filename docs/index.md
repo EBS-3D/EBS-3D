@@ -10,7 +10,7 @@ A parent-run STEM program bringing 3D design and printing to every student at EB
 
 - [Program overview](program/overview.md): what the program is and who runs it
 - [Launch plan](program/launch-plan.md): workstreams and timeline to launch
-- [Curriculum](curriculum/README.md): the before-school club and the grade units
+- [Curriculum](curriculum/README.md): the before-school club, and grade units (coming soon)
 - [Safety rules](safety.md)
 - [Tools and accounts](tools/README.md): Tinkercad, model libraries and printer software
 - [Weekly status meetings](meetings/README.md)

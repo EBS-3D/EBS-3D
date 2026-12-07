@@ -13,14 +13,14 @@ This repository is the program's public playbook: the curriculum, safety rules, 
 | Track | Who | What |
 | --- | --- | --- |
 | **Before-school club** | Students who sign up | A multi-week club where students design, print and take home their own projects |
-| **Full-school classroom units** | Every grade | One short unit per grade, delivered by classroom teachers with a shared printing kit |
+| **Full-school classroom units** *(coming soon)* | Every grade | One short unit per grade, delivered by classroom teachers with a shared printing kit. Rolls out one grade at a time starting in early February 2027 |
 
 ## What's here
 
 | Folder | Contents |
 | --- | --- |
 | [`docs/program/`](docs/program/) | Program overview, launch plan and timeline |
-| [`docs/curriculum/`](docs/curriculum/) | Before-school session plan and one unit per grade |
+| [`docs/curriculum/`](docs/curriculum/) | Before-school session plan, and grade units (coming soon) |
 | [`docs/safety.md`](docs/safety.md) | Printer safety rules for students, teachers and volunteers |
 | [`docs/tools/`](docs/tools/) | The design tools and model libraries we use, and how to set them up for a class |
 | [`docs/meetings/`](docs/meetings/) | Weekly status meeting format and notes template |
