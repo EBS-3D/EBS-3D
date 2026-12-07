@@ -29,6 +29,7 @@ What happens:
 | Start, pause and stop prints on the printer controls | No | Yes | Yes |
 | Change or load filament | No | Yes, with a trained adult present | Yes |
 | Remove a finished print from a cooled build plate | No | Yes | Yes |
+| Measure with calipers and metal rulers | Yes, with an adult's guidance | Yes | Yes |
 | Trim supports and stringing with snips | No | Yes, wearing safety glasses | Yes |
 | Use a 3D printing pen | No | Yes, at a pen station with an adult present | Yes |
 | Use a scraper, knife or blade | No | No | Yes |
@@ -38,7 +39,7 @@ A trained adult can pause any student's privileges at any time. Privileges also 
 
 ## Supervision
 
-- A trained adult is in the room whenever a printer is running, a 3D pen is switched on, or snips are out.
+- A trained adult is in the room whenever a printer is running, a 3D pen is switched on, or any hand tools are out.
 - Certified operators work the printer one at a time, with the adult close enough to see the printer.
 - Students who are not certified stay outside the marked printer area while printers are running.
 - Tools are counted out at the start of a session and counted back in at the end.
@@ -52,10 +53,27 @@ A trained adult can pause any student's privileges at any time. Privileges also 
 
 ## Air and materials
 
-- Print with **PLA** and **PETG** only. Any other material needs the equipment lead's and admin's approval first.
-- Run printers in a ventilated room. Use enclosed printers where possible, especially for PETG.
+Melting plastic releases ultrafine particles and gases, even with common filaments like PLA. Our rules follow the U.S. National Institute for Occupational Safety and Health (NIOSH) guide written for schools and makerspaces, [*Approaches to Safe 3D Printing*](https://www.cdc.gov/niosh/docs/2024-103/pdfs/2024-103.pdf) (2023), and its [fact sheet on 3D printing with filaments](https://stacks.cdc.gov/view/cdc/86044/cdc_86044_DS1.pdf). Families who want the research behind it can read the [Chemical Insights field study of 3D printing in K–12 schools](https://chemicalinsights.org/wp-content/uploads/2024/08/R360_3DP_081624.pdf).
+
+**Allowed filaments:** **PLA** and **PETG** only.
+
+**Never printed in the program:**
+
+- **ABS** and **ASA**
+- **Fiber- or particle-filled filaments**: carbon fiber, glass fiber, metal-filled, wood-filled and similar
+
+These are banned for student safety and are not stocked or brought in, even by adults. Any other material needs the equipment lead's and admin's approval first.
+
+**Keeping the air clean**
+
+- Run printers in a ventilated room, with fresh air or exhaust near the printers. Use enclosed printers where possible.
+- When buying printers, prefer models certified as low-emitting.
+- Don't hover: watch prints through the enclosure or from a step back, not with your face next to the nozzle.
+- No food or drinks in the printer area.
 - Store filament sealed and dry, out of reach of students who are not certified.
-- 3D pens use only the filament made for that pen.
+- 3D pens use only the PLA filament made for that pen.
+
+**Face masks:** the program provides a face mask to any student who asks for one, no questions asked. Masks are an extra layer, not a replacement for ventilation: an ordinary mask does not filter gases, so ventilation and distance stay the main protection.
 
 ## Hand tools
 
@@ -64,6 +82,18 @@ A trained adult can pause any student's privileges at any time. Privileges also 
 - Wear safety glasses: clipped plastic can fly.
 - Cut away from your body and hands, with the print resting on the table.
 - Close the snips and put them back in the tool tray as soon as you're done. Never carry them around the room.
+
+**Calipers**
+
+- Use calipers only for measuring. The jaw tips are pointed and sharp: never use them to scratch, poke, pry or scrape.
+- Close the jaws before setting calipers down, and keep them in their case.
+- Digital calipers run on button batteries, which are dangerous if swallowed. Only adults open the battery cover or change batteries.
+
+**Metal rulers**
+
+- Metal ruler edges and corners can be sharp. Hold the ruler flat on the table to measure.
+- Carry rulers flat and pointing down, and never swing or wave them.
+- Rulers with burrs or bent corners go to the equipment lead to be smoothed or replaced.
 
 **3D printing pens**
 
