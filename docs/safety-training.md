@@ -10,7 +10,7 @@ Until all three are recorded, the student follows the "not yet certified" column
 
 ## Training
 
-Run as one session of about 30 minutes for a small group, then the hands-on check one student at a time.
+Run as one session of about 45 minutes for a small group, then the hands-on check one student at a time.
 
 **Covered in the session**
 
@@ -21,6 +21,10 @@ Run as one session of about 30 minutes for a small group, then the hands-on chec
 - [ ] Waiting for the plate to cool, then flexing the plate to remove a print
 - [ ] What to do if something goes wrong: stop the print, step back, tell the adult
 - [ ] Keeping the printer area clear, and cords and hair away from moving parts
+- [ ] PLA and PETG: PETG runs hotter and its plate takes longer to cool
+- [ ] Snips: safety glasses, cutting away from the body, back in the tray when done
+- [ ] 3D pens: pen station and mat, never touching the tip, stand, switch off and unplug
+- [ ] The [zero-tolerance policy](safety.md#zero-tolerance-for-tool-misuse) for tool misuse, and what happens if it's broken
 
 **Hands-on check** (the student shows each one to the adult)
 
@@ -28,7 +32,10 @@ Run as one session of about 30 minutes for a small group, then the hands-on chec
 - [ ] Pauses and stops a print
 - [ ] Loads and unloads filament with the adult watching
 - [ ] Removes a cooled print without tools
+- [ ] Trims a support with snips, wearing safety glasses
+- [ ] Uses a 3D pen at the pen station and returns it to its stand switched off
 - [ ] Explains what they would do if they saw smoke or heard grinding
+- [ ] Explains the zero-tolerance policy in their own words
 
 ## Records
 
@@ -48,6 +55,7 @@ Training records and signed agreements contain student names, so **they are neve
 
 - Certification lasts to the end of the school year. Returning students take a short refresher and sign a new agreement each year.
 - A trained adult can pause a student's privileges on the spot for unsafe behaviour. The pause and its reason go in the notes column, and the program chair decides when privileges come back.
+- **Tool misuse is zero tolerance.** Privileges are suspended immediately, the parent is told the same day, and the program chair and school administration decide on any return (see the [safety rules](safety.md#zero-tolerance-for-tool-misuse)). The suspension, its date and reason go in the notes column.
 - Records are kept for the school year plus one year, or longer if the school's records policy requires it, then the originals are given back or destroyed as admin directs.
 
 ## Open items for admin
@@ -55,3 +63,4 @@ Training records and signed agreements contain student names, so **they are neve
 - [ ] Confirm where the signed originals are filed, and the retention period
 - [ ] Confirm whether the school's existing field-trip or tech-use forms already cover any of this
 - [ ] Confirm who besides the program chair may see the records
+- [ ] Confirm the zero-tolerance consequences line up with the school's discipline policy

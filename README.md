@@ -21,7 +21,8 @@ This repository is the program's public playbook: the curriculum, safety rules, 
 | --- | --- |
 | [`docs/program/`](docs/program/) | Program overview, launch plan and timeline |
 | [`docs/curriculum/`](docs/curriculum/) | Before-school session plan, and grade units (coming soon) |
-| [`docs/safety.md`](docs/safety.md) | Printer safety rules, student operator training and the signed safety agreement |
+| [`docs/safety.md`](docs/safety.md) | Safety rules for printers, snips and 3D pens; zero-tolerance policy; operator training and the signed safety agreement |
+| [`docs/families/`](docs/families/) | Information for parents and guardians, including the online safety guide |
 | [`docs/tools/`](docs/tools/) | The design tools and model libraries we use, and how to set them up for a class |
 | [`docs/meetings/`](docs/meetings/) | Weekly status meeting format and notes template |
 | [`models/`](models/) | Print files and design templates used in lessons |

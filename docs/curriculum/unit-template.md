@@ -26,7 +26,7 @@ The object each student or group designs, and roughly how big it is.
 
 ## Lessons
 
-1. **Lesson 1** (__ min):
+1. **Lesson 1** (__ min): opens with the [online safety lesson](online-safety.md) if the class hasn't had it this year.
 2. **Lesson 2** (__ min):
 
 ## Printing

@@ -17,7 +17,7 @@ Status: **drafting**.
 | Session | Topic | Students leave with |
 | --- | --- | --- |
 | 1 | What is 3D printing? See a printer run; hold finished prints; [safety training](../safety-training.md) | The safety agreement to bring back signed |
-| 2 | Tinkercad basics: shapes, moving, sizing, grouping | A first practice design |
+| 2 | [Online safety lesson](online-safety.md); Tinkercad basics: shapes, moving, sizing, grouping | The four online rules and a first practice design |
 | 3 | Design a name tag or keychain | A file ready to print |
 | 4 | Hands-on operator checks; first prints come back; what worked and what didn't | Their first print, and operator certification once the agreement is in |
 | 5 | Guided project: design to a real need (e.g. a pencil holder) | A design with a measured fit |

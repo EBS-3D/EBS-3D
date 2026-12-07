@@ -2,6 +2,10 @@
 
 Status: **drafting**. Curriculum is final on Dec 18, 2026, after teacher and admin review.
 
+## Online safety
+
+Every student takes the [online safety lesson](online-safety.md) before using design tools: in session 2 of the club, and at the start of each grade unit. Families get the [guide for parents](../families/online-safety.md).
+
 ## Before-school club
 
 See [before-school-club.md](before-school-club.md) for the session plan.
