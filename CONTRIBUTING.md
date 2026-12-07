@@ -8,7 +8,7 @@ Never commit:
 
 - **Student information**: names, initials, photos, videos, voices, grades, class lists, or work that identifies a student. Student-designed models may be added only with the parent's written permission and with no name attached.
 - **Contact details** for students, parents, teachers or volunteers: emails, phone numbers, addresses.
-- **Signup data**: form exports, rosters, attendance.
+- **Signup and safety records**: form exports, rosters, attendance, training logs, and signed safety agreements (blank templates are fine).
 - **Money details**: donor names and amounts, bank or account information, internal budget numbers. Public budget summaries are fine once the parent teacher group approves them.
 - **Passwords, account logins or access codes**, including Tinkercad class codes.
 - **Anything the school has not approved for public posting**, such as building layouts, schedules that reveal when children are where, or staff information.

@@ -9,6 +9,8 @@ private/
 *.xlsx
 roster*
 signup*
+*signed*
+training-log*
 
 # Slicer and printer output (regenerate from the model file)
 *.gcode
