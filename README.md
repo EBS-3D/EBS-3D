@@ -4,7 +4,7 @@
 
 # EBS 3D Printing Program
 
-A parent-run STEM program that brings 3D design and printing to every student at EBS, an elementary school. The school's parent teacher fundraising group runs the program, and it launches in January 2027.
+A parent-run STEM program that brings 3D design and printing to every student at EBS, an elementary school. The school's parent teacher fundraising group runs the program, and it launches in late January 2027.
 
 This repository is the program's public playbook: the curriculum, safety rules, tool setup guides and planning templates. Other schools and parent groups are welcome to reuse it (see [License](#license)).
 

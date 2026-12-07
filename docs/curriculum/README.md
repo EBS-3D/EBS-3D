@@ -1,6 +1,6 @@
 # Curriculum
 
-Status: **drafting**. Curriculum is final on Dec 11, 2026, after teacher and admin review.
+Status: **drafting**. Curriculum is final on Dec 18, 2026, after teacher and admin review.
 
 ## Before-school club
 

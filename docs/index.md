@@ -4,7 +4,7 @@ title: EBS 3D Printing Program
 
 ![EBS 3D Printing](assets/banner.svg)
 
-A parent-run STEM program bringing 3D design and printing to every student at EBS. Launching January 2027.
+A parent-run STEM program bringing 3D design and printing to every student at EBS. Launching late January 2027.
 
 ## Start here
 
