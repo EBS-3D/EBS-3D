@@ -18,10 +18,10 @@ The before-school club launches the week of **January 25, 2027**. Grade units ro
 | Nov 10, 2026 | Kickoff meeting; weekly status meetings begin |
 | Dec 4, 2026 | Space and before-school day of week confirmed with school admin |
 | Dec 11, 2026 | Launch budget approved; equipment ordered; program page live; signup opens |
-| Dec 18, 2026 | Curriculum final |
+| Dec 18, 2026 | Signup Closes |
 | Dec 21, 2026 – Jan 1, 2027 | Winter break |
 | Jan 4–15, 2027 | Printers set up and test-printed |
-| Jan 15, 2027 | Signup closes |
+| Jan 15, 2027 | Curriculum final |
 | Jan 19–22, 2027 | Volunteer training and dry run |
 | Jan 20, 2027 | Go/no-go decision |
 | **Week of Jan 25, 2027** | **Before-school club launches** |
