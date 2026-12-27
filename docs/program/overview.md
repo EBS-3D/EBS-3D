@@ -4,17 +4,14 @@ The EBS 3D Printing Program teaches elementary students to design an idea on a c
 
 ## Who runs it
 
-The school's parent teacher fundraising group runs the program in partnership with school administration.
+The EBS's Academic Fundraising Partnership runs the program in partnership with school administration.
 
 | Role | Responsibility |
 | --- | --- |
-| Program chair | Overall plan, timeline and decisions |
-| Parent teacher group liaison | Budget approval and funds |
-| School administration | Approvals, calendar and school policies |
-| Curriculum lead | Session plans and grade units, teacher reviews |
-| Web and communications lead | Program page, signup and announcements |
-| Fundraising lead | Grants, sponsors and the end-of-year showcase |
-| Equipment lead | Printers, classroom kits, setup and maintenance |
+| Program Chair | Overall plan, timeline and decisions |
+| AFP Liaison | Budget approval and funds |
+| School Administration | Approvals, calendar and school policies |
+| Faculty Advisor | Session plans and grade units, teacher reviews |
 
 ## Two tracks
 
@@ -24,7 +21,7 @@ The school's parent teacher fundraising group runs the program in partnership wi
 
 ## Funding
 
-The program is funded by the parent teacher group, grants, sponsors and in-kind donations. A light end-of-year family showcase displays student work and gives families a chance to donate.
+The program is funded by the EBS AFP, grants, sponsors and in-kind donations. A light end-of-year family showcase displays student work and gives families a chance to donate.
 
 ## Principles
 
