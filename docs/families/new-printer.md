@@ -37,6 +37,21 @@ We follow the U.S. National Institute for Occupational Safety and Health (NIOSH)
 - **Small parts.** Tiny prints and broken pieces can be choking hazards for young siblings.
 - **Sharp tools.** Removing supports and cleaning up prints means snips and scrapers. Children should use them only with an adult and wear safety glasses.
 
+## A note on resin printers
+
+> ⚠️ **EBS uses only filament printers.** The program doesn't use, teach or support resin printers, and resin isn't allowed at EBS.
+
+Some printers, like many from Elegoo, Anycubic and Creality, use liquid resin cured by light instead of plastic filament. Resin printers make very detailed prints, but **uncured resin is toxic**. It can irritate or burn skin and eyes, cause allergic reactions that get worse with each exposure, and give off fumes. The isopropyl alcohol used to wash prints is flammable.
+
+If you have a resin printer at home:
+
+- **Adults only.** Children shouldn't handle resin, uncured prints or the cleaning alcohol.
+- **Protect yourself.** Wear nitrile gloves and safety glasses every time, and wash off any skin contact right away with soap and water.
+- **Ventilate.** Use the printer in a well-ventilated space away from living and sleeping areas, ideally in an enclosure that vents outside.
+- **Keep it away from kids and pets,** along with resin bottles, used gloves, paper towels and wash containers.
+- **Cure before you dispose.** Never pour liquid resin or dirty alcohol down the drain. Cure leftovers under UV light or sunlight before throwing them away, and follow your local hazardous waste rules.
+- **Follow the maker's safety instructions** and the resin's safety data sheet. The NIOSH guide above also covers resin printing.
+
 ## Software: slicers
 
 A slicer turns a 3D model into instructions your printer can follow. Use the slicer your printer's maker recommends to start:
