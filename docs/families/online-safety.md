@@ -29,7 +29,7 @@ Many children want to keep designing at home. That's wonderful, and it means you
 **AI tools**
 
 - AI chatbots and apps that make pictures or 3D models are easy to find, but many aren't made for children. Check each tool's age requirement: some require users to be 13 or older, and some require 18.
-- If your child uses AI at home, set it up with them, and use it together where you can.
+- If your child uses AI at home, set it up with them, and use it together where you can supervise their access and use.
 - Remind your child never to type personal information, like their name, school, address or photos, into an AI tool. What they type may be saved.
 - AI can sound confident and still be wrong. Encourage your child to check answers and to try things themselves first.
 - Ask your child to tell you if an AI says something strange or upsetting, or asks for personal information.
