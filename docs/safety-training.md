@@ -25,6 +25,7 @@ Run as one session of about 45 minutes for a small group, then the hands-on chec
 - [ ] Snips: safety glasses, cutting away from the body, back in the tray when done
 - [ ] Calipers and metal rulers: measuring only, sharp tips and edges, button batteries are adults-only
 - [ ] Air: why we use only PLA and PETG, not hovering over printers, and that anyone can ask for a mask
+- [ ] Material samples: other plastics may come in as finished parts to test, never to print; wear safety glasses when breaking them
 - [ ] The [zero-tolerance policy](safety.md#zero-tolerance-for-tool-misuse) for tool misuse, and what happens if it's broken
 
 **Hands-on check** (the student shows each one to the adult)

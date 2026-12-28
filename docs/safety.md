@@ -61,7 +61,14 @@ Melting plastic releases ultrafine particles and gases, even with common filamen
 - **ABS** and **ASA**
 - **Fiber- or particle-filled filaments**: carbon fiber, glass fiber, metal-filled, wood-filled and similar
 
-These are banned for student safety and are not stocked or brought in, even by adults. Any other material needs the equipment lead's and admin's approval first.
+These filaments are banned for student safety: they are never printed at school, and the filament is not stocked or brought in, even by adults. Any other filament needs the equipment lead's and admin's approval before it is printed at school.
+
+**Finished samples in other materials:** for the materials lesson, an adult may print sample parts in banned or unapproved materials **off-site** and bring in the **finished parts** for students to handle, compare and strength-test. This is allowed because the emissions come from printing, not from handling a cooled, finished part. These rules apply to the samples:
+
+- Only finished, fully cooled parts come to school. No filament, and no printing of these materials on site.
+- Students may bend, load and break the samples, wearing safety glasses, because broken plastic can fly.
+- Samples are never sanded, cut, drilled or heated at school, since that can release dust or fumes.
+- Samples are labeled by material, used only under adult supervision, and stored with the program's supplies or taken home after the lesson.
 
 **Keeping the air clean**
 
