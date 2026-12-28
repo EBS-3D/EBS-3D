@@ -40,6 +40,8 @@ Many children want to keep designing at home. That's wonderful, and it means you
 - Talk about the four rules your child learned at EBS, and ask your child to show you what they're making.
 - Make sure your child knows they can always tell you if something online feels wrong, and that they won't lose the device for telling you.
 
+New to 3D printing at home? See [Got a 3D printer at home? Start here](new-printer.md).
+
 ## Questions
 
 Email the 3D program chair at [3d@ebs-afp.org](mailto:3d@ebs-afp.org). If you would rather your child not use online tools at all, tell us: we can provide offline activities.
