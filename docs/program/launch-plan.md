@@ -16,7 +16,7 @@ The before-school club launches the week of **January 25, 2027**. Grade units ro
 | Date | Milestone |
 | --- | --- |
 | Nov 10, 2026 | Kickoff meeting; weekly status meetings begin |
-| Dec 4, 2026 | Space and before-school day of week confirmed with school admin |
+| Dec 4, 2026 | Space and before-school day of week confirmed with EBS administration |
 | Dec 11, 2026 | Launch budget approved; equipment ordered; program page live; signup opens |
 | Dec 18, 2026 | Signup Closes |
 | Dec 21, 2026 – Jan 1, 2027 | Winter break |

@@ -1,8 +1,8 @@
 # Online safety: a guide for parents and guardians
 
-Your child will use online design tools in the EBS 3D Printing Program. At school, every student works in a teacher-run class space and does not post anything publicly. This guide explains what happens at school, and what is up to you if your child keeps designing at home.
+Your child will use online design tools in the EBS 3D Printing Program. At EBS, every student works in a teacher-run class space and does not post anything publicly. This guide explains what happens at EBS, and what is up to you if your child keeps designing at home.
 
-## At school
+## At EBS
 
 - Students design in a **Tinkercad class run by a teacher**. The teacher can see and moderate their work, and nothing is posted publicly.
 - Students **do not need a personal account** for the program, and are not asked to create one.
@@ -11,7 +11,7 @@ Your child will use online design tools in the EBS 3D Printing Program. At schoo
 
 ## At home: your responsibilities
 
-Many children want to keep designing at home. That's wonderful, and it means you take on the role our teachers play at school.
+Many children want to keep designing at home. That's wonderful, and it means you take on the role our teachers play at EBS.
 
 **Accounts**
 
@@ -28,9 +28,9 @@ Many children want to keep designing at home. That's wonderful, and it means you
 **Everyday habits**
 
 - Keep devices in a shared room while your child is online.
-- Talk about the four rules from school, and ask your child to show you what they're making.
+- Talk about the four rules your child learned at EBS, and ask your child to show you what they're making.
 - Make sure your child knows they can always tell you if something online feels wrong, and that they won't lose the device for telling you.
 
 ## Questions
 
-Contact the program chair through the school's parent teacher group. If you would rather your child not use online tools at all, tell us: we can provide offline activities.
+Email the 3D program chair at [3d@ebs-afp.org](mailto:3d@ebs-afp.org). If you would rather your child not use online tools at all, tell us: we can provide offline activities.

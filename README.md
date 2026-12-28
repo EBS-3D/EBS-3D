@@ -4,7 +4,7 @@
 
 # EBS 3D Printing Program
 
-An AFP-run STEM program that brings 3D design and printing to every student at EBS, an elementary school. The school's parent teacher fundraising group runs the program, and it launches in late January 2027.
+A STEM program that brings 3D design and printing to every student at EBS, an elementary school. EBS's Academic Fundraising Partnership runs the program, and it launches in late January 2027.
 
 This repository is the program's public playbook: the curriculum, safety rules, tool setup guides and planning templates. Other schools and parent groups are welcome to reuse it (see [License](#license)).
 
@@ -34,7 +34,10 @@ The `docs/` folder is published with GitHub Pages. Once Pages is turned on, the 
 
 ## Get involved
 
-Parents, teachers and community volunteers can help with lessons, printer care and fundraising. Contact the program chair through the school's parent teacher group.
+Parents, teachers and community volunteers can help with lessons, printer care and fundraising.
+
+- **General questions and volunteering:** visit [ebs-afp.org/volunteer](https://www.ebs-afp.org/volunteer).
+- **Questions about the 3D printing program:** email the 3D program chair at [3d@ebs-afp.org](mailto:3d@ebs-afp.org).
 
 To suggest a change to these docs, see [CONTRIBUTING.md](CONTRIBUTING.md). **Read the privacy rules there before adding anything.**
 

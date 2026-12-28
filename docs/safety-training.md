@@ -41,12 +41,12 @@ Run as one session of about 45 minutes for a small group, then the hands-on chec
 
 ## Records
 
-Training records and signed agreements contain student names, so **they are never stored in this public repository**. They live in the program's private records, which only the program chair, the equipment lead and school administration can open.
+Training records and signed agreements contain student names, so **they are never stored in this public repository**. They live in the program's private records, which only the program chair, the equipment lead and EBS administration can open.
 
 | Record | Where it is kept | Who updates it |
 | --- | --- | --- |
 | **Training log**: one row per student | Private program spreadsheet | The adult who ran the hands-on check |
-| **Signed agreement**: the paper original | Locked file at the school office, or where admin directs | Program chair |
+| **Signed agreement**: the paper original | Locked file at the EBS office, or where admin directs | Program chair |
 | **Scanned copy** of each signed agreement | Private program folder | Program chair |
 
 **Training log columns:** student name · grade · training date · hands-on check date · adult who checked them · agreement received (date) · certified through (date) · notes (pauses or removal).
@@ -57,12 +57,12 @@ Training records and signed agreements contain student names, so **they are neve
 
 - Certification lasts to the end of the school year. Returning students take a short refresher and sign a new agreement each year.
 - A trained adult can pause a student's privileges on the spot for unsafe behaviour. The pause and its reason go in the notes column, and the program chair decides when privileges come back.
-- **Tool misuse is zero tolerance.** Privileges are suspended immediately, the parent is told the same day, and the program chair and school administration decide on any return (see the [safety rules](safety.md#zero-tolerance-for-tool-misuse)). The suspension, its date and reason go in the notes column.
-- Records are kept for the school year plus one year, or longer if the school's records policy requires it, then the originals are given back or destroyed as admin directs.
+- **Tool misuse is zero tolerance.** Privileges are suspended immediately, the parent is told the same day, and the program chair and EBS administration decide on any return (see the [safety rules](safety.md#zero-tolerance-for-tool-misuse)). The suspension, its date and reason go in the notes column.
+- Records are kept for the school year plus one year, or longer if EBS's records policy requires it, then the originals are given back or destroyed as admin directs.
 
 ## Open items for admin
 
 - [ ] Confirm where the signed originals are filed, and the retention period
-- [ ] Confirm whether the school's existing field-trip or tech-use forms already cover any of this
+- [ ] Confirm whether EBS's existing field-trip or tech-use forms already cover any of this
 - [ ] Confirm who besides the program chair may see the records
-- [ ] Confirm the zero-tolerance consequences line up with the school's discipline policy
+- [ ] Confirm the zero-tolerance consequences line up with EBS's discipline policy
