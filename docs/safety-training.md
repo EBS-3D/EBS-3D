@@ -25,7 +25,6 @@ Run as one session of about 45 minutes for a small group, then the hands-on chec
 - [ ] Snips: safety glasses, cutting away from the body, back in the tray when done
 - [ ] Calipers and metal rulers: measuring only, sharp tips and edges, button batteries are adults-only
 - [ ] Air: why we use only PLA and PETG, not hovering over printers, and that anyone can ask for a mask
-- [ ] 3D pens: pen station and mat, never touching the tip, stand, switch off and unplug
 - [ ] The [zero-tolerance policy](safety.md#zero-tolerance-for-tool-misuse) for tool misuse, and what happens if it's broken
 
 **Hands-on check** (the student shows each one to the adult)
@@ -36,7 +35,6 @@ Run as one session of about 45 minutes for a small group, then the hands-on chec
 - [ ] Removes a cooled print without tools
 - [ ] Measures a print with calipers and a metal ruler, then puts them away closed and flat
 - [ ] Trims a support with snips, wearing safety glasses
-- [ ] Uses a 3D pen at the pen station and returns it to its stand switched off
 - [ ] Explains what they would do if they saw smoke or heard grinding
 - [ ] Explains the zero-tolerance policy in their own words
 

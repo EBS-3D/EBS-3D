@@ -8,7 +8,7 @@ Students may run the printers and use hand tools once they are **certified opera
 
 Tools and printers are for making things, never for hurting, threatening or damaging. **Any misuse ends the student's access to tools and printers immediately**, with no warning step. Misuse includes:
 
-- Pointing a hot 3D pen or cutting tool at a person, or touching anyone with one
+- Pointing a cutting tool at a person, or touching anyone with one
 - Using any tool to damage equipment, furniture or someone else's work
 - Taking a tool out of the work area
 - Opening, tampering with or blocking a printer
@@ -31,7 +31,6 @@ What happens:
 | Remove a finished print from a cooled build plate | No | Yes | Yes |
 | Measure with calipers and metal rulers | Yes, with an adult's guidance | Yes | Yes |
 | Trim supports and stringing with snips | No | Yes, wearing safety glasses | Yes |
-| Use a 3D printing pen | No | Yes, at a pen station with an adult present | Yes |
 | Use a scraper, knife or blade | No | No | Yes |
 | Clear a jam, change a nozzle, open the printer for repair | No | No | Equipment lead or trained adult |
 
@@ -39,7 +38,7 @@ A trained adult can pause any student's privileges at any time. Privileges also 
 
 ## Supervision
 
-- A trained adult is in the room whenever a printer is running, a 3D pen is switched on, or any hand tools are out.
+- A trained adult is in the room whenever a printer is running or any hand tools are out.
 - Certified operators work the printer one at a time, with the adult close enough to see the printer.
 - Students who are not certified stay outside the marked printer area while printers are running.
 - Tools are counted out at the start of a session and counted back in at the end.
@@ -71,7 +70,6 @@ These are banned for student safety and are not stocked or brought in, even by a
 - Don't hover: watch prints through the enclosure or from a step back, not with your face next to the nozzle.
 - No food or drinks in the printer area.
 - Store filament sealed and dry, out of reach of students who are not certified.
-- 3D pens use only the PLA filament made for that pen.
 
 **Face masks:** the program provides a face mask to any student who asks for one, no questions asked. Masks are an extra layer, not a replacement for ventilation: an ordinary mask does not filter gases, so ventilation and distance stay the main protection.
 
@@ -94,14 +92,6 @@ These are banned for student safety and are not stocked or brought in, even by a
 - Metal ruler edges and corners can be sharp. Hold the ruler flat on the table to measure.
 - Carry rulers flat and pointing down, and never swing or wave them.
 - Rulers with burrs or bent corners go to the equipment lead to be smoothed or replaced.
-
-**3D printing pens**
-
-- Use pens only at the pen station, on a heat-safe mat.
-- Hold the pen like a pencil. Never touch the metal tip or the fresh plastic coming out of it.
-- Set the pen down only in its stand, never on the table or your lap.
-- Switch off and unplug the pen when you're done, and let it cool in its stand.
-- For the youngest grades, prefer low-temperature pens made for children.
 
 ## Equipment
 
