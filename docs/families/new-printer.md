@@ -6,9 +6,17 @@ This guide is for EBS families who have a new 3D printer at home, whether or not
 
 **Read your printer's own quick start guide.** Your printer's maker has the most accurate setup steps for your model. Most printers come with a QR code or link to them.
 
-- **Bambu Lab:** [Bambu Lab Wiki](https://wiki.bambulab.com), with setup guides, troubleshooting and error codes for each printer
-- **Prusa:** [Prusa Knowledge Base](https://help.prusa3d.com), with first-print guides, troubleshooting and a free beginner e-book
-- **Other brands:** look for "support," "wiki" or "manual" on the maker's website, and search it by your printer's exact model name
+| Brand | Official help site |
+| --- | --- |
+| Bambu Lab | [Bambu Lab Wiki](https://wiki.bambulab.com) |
+| Creality | [Creality Wiki](https://wiki.creality.com) |
+| Elegoo | [Elegoo Wiki](https://wiki.elegoo.com) |
+| Anycubic | [Anycubic Wiki](https://wiki.anycubic.com) |
+| Prusa | [Prusa Knowledge Base](https://help.prusa3d.com) |
+| Flashforge | [Flashforge Wiki](https://wiki.flashforge.com) |
+| Snapmaker | [Snapmaker Wiki](https://wiki.snapmaker.com) |
+
+Each site has manuals, setup guides and troubleshooting for every model. Search it by your printer's exact model name. Another brand? Look for "support," "wiki" or "manual" on the maker's website.
 
 **Pick a good spot.**
 
@@ -34,8 +42,14 @@ We follow the U.S. National Institute for Occupational Safety and Health (NIOSH)
 A slicer turns a 3D model into instructions your printer can follow. Use the slicer your printer's maker recommends to start:
 
 - **Bambu Studio** for Bambu Lab printers. This is what we use in the EBS lab.
+- **Creality Print** for Creality printers
+- **Anycubic Slicer Next** for Anycubic printers
 - **PrusaSlicer** for Prusa printers
-- **[Orca Slicer](https://github.com/SoftFever/OrcaSlicer)**, a free, open-source slicer that works with many brands. We use it in the EBS lab too.
+- **Flash Studio** (formerly Orca-Flashforge) for Flashforge printers
+- **Snapmaker Orca** for Snapmaker printers
+- **[Orca Slicer](https://github.com/SoftFever/OrcaSlicer)**, a free, open-source slicer that works with many brands, including Elegoo. We use it in the EBS lab too.
+
+Your printer maker's help site above links to its slicer download.
 
 Start with the slicer's built-in profile for your printer and filament. Default settings print well on most current printers.
 
