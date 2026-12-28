@@ -19,3 +19,7 @@ A parent-run STEM program bringing 3D design and printing to every student at EB
 ## Reuse
 
 Everything here is licensed CC BY 4.0. Other schools are welcome to adapt it, with credit.
+
+## AI use
+
+Much of this content was drafted with the help of Claude, an AI assistant made by Anthropic, and reviewed and edited by the program chair. See the [AI use disclosure](https://github.com/EBS-3D/EBS-3D/blob/main/CONTRIBUTING.md#ai-use-disclosure) for details.

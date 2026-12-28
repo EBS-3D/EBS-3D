@@ -41,6 +41,10 @@ Parents, teachers and community volunteers can help with lessons, printer care a
 
 To suggest a change to these docs, see [CONTRIBUTING.md](CONTRIBUTING.md). **Read the privacy rules there before adding anything.**
 
+## AI use
+
+Much of this content was drafted with the help of Claude, an AI assistant made by Anthropic, and reviewed and edited by the program chair. See the [AI use disclosure](CONTRIBUTING.md#ai-use-disclosure) for details.
+
 ## License
 
 Written content and lesson materials are licensed under [CC BY 4.0](LICENSE.md): reuse and adapt them freely with credit to the EBS 3D Printing Program. Third-party models in `models/` keep their original licenses, listed beside each file.

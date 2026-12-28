@@ -15,6 +15,18 @@ Never commit:
 
 If something private is committed by mistake, tell the program chair right away. Deleting the file is not enough, because it stays in the history.
 
+## AI use disclosure
+
+Most of the content in this repository, including the lesson plans, safety rules, guides and templates, was drafted with the help of **Claude, an AI assistant made by Anthropic**. The program chair directs that work, reviews and edits everything before it is published, and is responsible for what appears here.
+
+AI can make mistakes. If you spot something wrong or unclear, open an issue or email the 3D program chair at [3d@ebs-afp.org](mailto:3d@ebs-afp.org).
+
+**If you use AI to help with a contribution:**
+
+- Read and check everything it produces before you submit it. You are responsible for your contribution.
+- Never paste student information, contact details, signup or safety records, or anything else covered by the privacy rules above into an AI tool.
+- Say in your pull request that you used AI, and what for.
+
 ## How to suggest a change
 
 1. **Small fix** (typo, broken link): edit the file on GitHub and open a pull request.
